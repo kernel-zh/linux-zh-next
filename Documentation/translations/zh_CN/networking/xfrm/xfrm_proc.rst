@@ -1,12 +1,6 @@
 .. SPDX-License-Identifier: GPL-2.0
 
-.. include:: ../disclaimer-zh_CN.rst
-
-:Original: Documentation/networking/xfrm_proc.rst
-
-:翻译:
-
-   王亚鑫 Wang Yaxin <wang.yaxin@zte.com.cn>
+.. include:: ../../disclaimer-zh_CN.rst
 
 =================================
 XFRM proc - /proc/net/xfrm_* 文件

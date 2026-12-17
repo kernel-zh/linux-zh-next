@@ -24,6 +24,16 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 -------------------------------------------------------------------
 [Cooking]
 
+* Ronghan Yu 2026-12-15
+  [PATCH 0/2] docs/zh_CN: translate perf security and LSM BPF docs
+  [PATCH 1/2] docs/zh_CN: translate admin-guide/perf-security.rst
+  [PATCH 2/2] docs/zh_CN: translate bpf/prog_lsm.rst
+
+  Waiting for response.
+  source: <tencent_5C60947B9E3A010B2F9C3A93CA1990D87C07@qq.com> #cover
+  source: <tencent_332270864CCE67F063AF8027EEF5EAFE2D09@qq.com> #[1/2]
+
+
 * Zhao Zhengzhuo 2026-12-09
   [PATCH v2] zh_CN/mm: fix a typo in memory-model.rst
 

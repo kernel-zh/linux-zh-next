@@ -27,7 +27,8 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 * Wu Ming Yi 2026-12-18
   [PATCH] docs/zh_CN: add real-time core-api translation
 
-  Needs review.
+  Waiting for response.
+  cf. <ayUB7F-dQZSdnJ2x@wyuan.org>
   source: <tencent_6A0C3F5F1675105A0D451A7C4A3F6A964108@qq.com>
 
 

@@ -24,6 +24,13 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 -------------------------------------------------------------------
 [Cooking]
 
+* Wu Ming Yi 2026-12-18
+  [PATCH] docs/zh_CN: add real-time core-api translation
+
+  Needs review.
+  source: <tencent_6A0C3F5F1675105A0D451A7C4A3F6A964108@qq.com>
+
+
 * Ronghan Yu 2026-12-15
   [PATCH 0/2] docs/zh_CN: translate perf security and LSM BPF docs
   [PATCH 1/2] docs/zh_CN: translate admin-guide/perf-security.rst

@@ -24,6 +24,15 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 -------------------------------------------------------------------
 [Cooking]
 
+* Xiongwei Song 2026-12-18
+  [PATCH v5 0/2] Add RCU docs Chinese translation
+  [PATCH v5 1/2] docs/zh_CN: Add RCU/index.rst translation
+  [PATCH v5 2/2] docs/zh_CN: Add RCU/whatisRCU.rst Chinese translation
+
+  Needs review.
+  source: <20261218132107.5357-1-xiongwei.song@linux.dev>
+
+
 * Wu Ming Yi 2026-12-18
   [PATCH] docs/zh_CN: add real-time core-api translation
 
@@ -47,17 +56,6 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 
   Reviewed by Dongliang Mu and Weijie Yuan.
   source: <78B5A9319679B446+20261209014913.1253574-1-zhaozhengzhuo@uniontech.com>
-
-
-* Xiongwei Song 2026-12-08
-  [PATCH v4 0/2] Add RCU docs Chinese translation
-  [PATCH v4 1/2] docs/zh_CN: Add RCU/index.rst translation
-  [PATCH v4 2/2] docs/zh_CN: Add RCU/whatisRCU.rst Chinese translation
-
-  Waiting for response.
-  cf. <axwQWXMzXkazjF1G@wyuan.org>
-  cf. <ddfef710-6395-4295-9d96-a155e187d38f@hust.edu.cn>
-  source: <20261208140348.8057-1-xiongwei.song@linux.dev>
 
 
 * Yaoze Wang (Yunyun) 2026-12-06

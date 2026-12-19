@@ -41,11 +41,11 @@
    applying-patches
    backporting
    volatile-considered-harmful
+   botching-up-ioctls
 
 Todolist:
 
 * adding-syscalls
-* botching-up-ioctls
 
 政策指南与开发者声明
 --------------------

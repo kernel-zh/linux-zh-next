@@ -11,9 +11,7 @@
 .. toctree::
    :maxdepth: 1
 
+   core
    ecryptfs
-
-TODOLIST:
-* core
-* request-key
-* trusted-encrypted
+   request-key
+   trusted-encrypted

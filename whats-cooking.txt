@@ -24,6 +24,17 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 -------------------------------------------------------------------
 [Cooking]
 
+* Yi Dongquan 2026-12-21
+  [PATCH v3 0/4] docs/zh_CN: translate key management documentation
+  [PATCH v3 1/4] docs/zh_CN: add eCryptfs encrypted keys translation
+  [PATCH v3 2/4] docs/zh_CN: translate keys core documentation
+  [PATCH v3 3/4] docs/zh_CN: translate key request documentation
+  [PATCH v3 4/4] docs/zh_CN: translate trusted and encrypted keys documentation
+
+  Needs review.
+  source: <tencent_C81D77666924384E773C4C6F1CBD664C0D07@qq.com>
+
+
 * Yikun Wei 2026-12-19
   [PATCH v6 0/4] docs/zh_CN: Add four process translations
   [PATCH v6 1/4] docs/zh_CN: Add contribution maturity model translation
@@ -31,7 +42,7 @@ Please report any mirror instability to linux-doc@vger.kernel.org
   [PATCH v6 3/4] docs/zh_CN: Add backporting translation
   [PATCH v6 4/4] docs/zh_CN: Add botching-up-ioctls translation
 
-  Needs review.
+  Excepting a reroll.
   source: <20261219053319.6-1-YikunWei@126.com>
 
 
@@ -52,14 +63,15 @@ Please report any mirror instability to linux-doc@vger.kernel.org
   source: <tencent_6A0C3F5F1675105A0D451A7C4A3F6A964108@qq.com>
 
 
-* Ronghan Yu 2026-12-15
-  [PATCH 0/2] docs/zh_CN: translate perf security and LSM BPF docs
-  [PATCH 1/2] docs/zh_CN: translate admin-guide/perf-security.rst
-  [PATCH 2/2] docs/zh_CN: translate bpf/prog_lsm.rst
+* Ronghan Yu 2026-12-17
+  [PATCH v2 0/2] docs/zh_CN: translate perf security and LSM BPF docs
+  [PATCH v2 1/2] docs/zh_CN: translate admin-guide/perf-security.rst
+  [PATCH v2 2/2] docs/zh_CN: translate bpf/prog_lsm.rst
+
+  Thread broken.
 
   Waiting for response.
-  source: <tencent_5C60947B9E3A010B2F9C3A93CA1990D87C07@qq.com> #cover
-  source: <tencent_332270864CCE67F063AF8027EEF5EAFE2D09@qq.com> #[1/2]
+  source: <tencent_A38B491C4C139399835835E0F2FBC8BA0807@qq.com> #[1/2]
 
 
 * Zhao Zhengzhuo 2026-12-09

@@ -1,0 +1,88 @@
+#!/bin/sh
+# Run from the Linux working tree, e.g. Meta/pushall -n
+# Push master, docs-mw, docs-zh-next and docs-zh-seen to next and yuan.
+# Push author/topic branches to next only.
+
+set -f
+topics=
+dry_run=
+listed=
+
+usage () {
+	echo "usage: $0 [-n | --dry-run] [branch ...]"
+}
+
+case "$1" in
+-n|--dry-run) dry_run=--dry-run; shift ;;
+-h|--help) usage; exit 0 ;;
+esac
+
+if test "$#" = 0
+then
+	# Git refnames cannot contain whitespace. Globbing is disabled above.
+	branches=$(git for-each-ref --format='%(refname:strip=2)' refs/heads/) ||
+		exit 1
+	set -- $branches
+	listed=yes
+fi
+
+# Keep shared refspecs in "$@" and collect topics separately.
+for branch
+do
+	shift
+	case "$branch" in
+	master|docs-mw|docs-zh-next)
+		policy=normal ;;
+	docs-zh-seen)
+		policy=force ;;
+	-*)	usage >&2; exit 2 ;;
+	b4/*|backup/*|*/*/*)
+		policy=skip ;;
+	?*/?*)	policy=topic ;;
+	*)	policy=skip ;;
+	esac
+
+	if test "$policy" = skip
+	then
+		test -n "$listed" && continue
+		echo >&2 "Outside pushall scope: $branch. Use git push manually."
+		exit 1
+	fi
+
+	ref=refs/heads/$branch
+	if test -z "$listed" && ! git show-ref --verify --quiet "$ref"
+	then
+		echo >&2 "No such local branch: $branch"
+		exit 1
+	fi
+	case "$policy" in
+	normal) set -- "$@" "$ref:$ref" ;;
+	force)  set -- "$@" "+$ref:$ref" ;;
+	topic)  topics="$topics +$ref:$ref" ;;
+	esac
+done
+
+# Do not fall back to the remote's default refspecs on an empty selection.
+test "$#" -gt 0 || test -n "$topics" || {
+	echo >&2 "No branches to push."
+	exit 1
+}
+
+push_to () {
+	remote=$1
+	shift
+	printf '%s: ' "$remote" >&2
+	git push --atomic --no-follow-tags $dry_run "$remote" "$@"
+}
+
+# Catch a missing remote before updating next. Atomicity is per remote.
+if test "$#" -gt 0
+then
+	git remote get-url --push yuan >/dev/null || exit 1
+fi
+
+push_to next "$@" $topics || exit 1
+if test "$#" -gt 0
+then
+	push_to yuan "$@" || exit 1
+fi

@@ -24,15 +24,22 @@ Please report any mirror instability to linux-doc@vger.kernel.org
 -------------------------------------------------------------------
 [Cooking]
 
-* Yi Dongquan 2026-12-21
-  [PATCH v3 0/4] docs/zh_CN: translate key management documentation
-  [PATCH v3 1/4] docs/zh_CN: add eCryptfs encrypted keys translation
-  [PATCH v3 2/4] docs/zh_CN: translate keys core documentation
-  [PATCH v3 3/4] docs/zh_CN: translate key request documentation
-  [PATCH v3 4/4] docs/zh_CN: translate trusted and encrypted keys documentation
+* Chenjia Lv 2026-12-23
+  [PATCH] docs/zh_CN: sync mm/ksm.rst with upstream
 
   Needs review.
-  source: <tencent_C81D77666924384E773C4C6F1CBD664C0D07@qq.com>
+  source: <20261223140435.15195-1-lvchenjia@163.com>
+
+
+* Yi Dongquan 2026-12-23
+  [PATCH v5 0/4] docs/zh_CN: translate key management documentation
+  [PATCH v5 1/4] docs/zh_CN: add eCryptfs encrypted keys translation
+  [PATCH v5 2/4] docs/zh_CN: translate keys core documentation
+  [PATCH v5 3/4] docs/zh_CN: translate key request documentation
+  [PATCH v5 4/4] docs/zh_CN: translate trusted and encrypted keys documentation
+
+  Needs review.
+  source: <tencent_718370F09AD53412DC2FA403E012DCA13009@qq.com>
 
 
 * Yikun Wei 2026-12-19

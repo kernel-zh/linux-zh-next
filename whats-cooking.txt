@@ -3,7 +3,7 @@ Cc: Alex Shi <alexs@kernel.org>, Dongliang Mu <dzm91@hust.edu.cn>,
 	Yanteng Si <si.yanteng@linux.dev>,
 	Chen-Yu Yeh <chenyou910331@gmail.com>,
 	Weijie Yuan <wy@wyuan.org>
-Subject: What's cooking in Chinese docs (Dec 2026, #01)
+Subject: What's cooking in Chinese docs (Dec 2026, #02)
 
 Here are the topics for Chinese docs waiting to be merged.
 
@@ -20,6 +20,8 @@ Mirrors:
     https://mirror.nju.edu.cn/git/kernel-doc-zh.git (experimental)
 
 Please report any mirror instability to linux-doc@vger.kernel.org
+
+Happy holidays!
 
 -------------------------------------------------------------------
 [Cooking]
@@ -49,7 +51,7 @@ Please report any mirror instability to linux-doc@vger.kernel.org
   [PATCH v6 3/4] docs/zh_CN: Add backporting translation
   [PATCH v6 4/4] docs/zh_CN: Add botching-up-ioctls translation
 
-  Excepting a reroll.
+  Waiting for response. && Excepting a reroll.
   source: <20261219053319.6-1-YikunWei@126.com>
 
 
@@ -147,7 +149,7 @@ Please report any mirror instability to linux-doc@vger.kernel.org
   [PATCH v2 24/25] docs/zh_TW: process: sync submit-checklist.rst with the English original
   [PATCH v2 25/25] docs/zh_TW: process: sync submitting-patches.rst with the English original
 
-  Waiting for response.
+  Will be replaced by a merged series.
   source: <20261123110217.170025-1-chenyou910331@gmail.com>
 
 
@@ -167,7 +169,7 @@ Please report any mirror instability to linux-doc@vger.kernel.org
   [PATCH v2 12/13] docs/zh_TW: process: add threat-model.rst translation
   [PATCH v2 13/13] docs/zh_TW: process: add maintainers.rst translation
 
-  Waiting for response.
+  Will be replaced by a merged series.
   source: <20261123110637.172045-1-chenyou910331@gmail.com>
 
 

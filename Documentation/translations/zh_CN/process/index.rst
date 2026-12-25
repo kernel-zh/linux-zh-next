@@ -58,6 +58,7 @@ Todolist:
    license-rules
    code-of-conduct
    code-of-conduct-interpretation
+   contribution-maturity-model
    kernel-enforcement-statement
    kernel-driver-statement
    stable-api-nonsense
@@ -67,7 +68,6 @@ Todolist:
 
 Todolist:
 
-* contribution-maturity-model
 * generated-content
 * coding-assistants
 * conclave

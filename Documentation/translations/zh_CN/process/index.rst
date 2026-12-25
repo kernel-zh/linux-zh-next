@@ -106,10 +106,14 @@ Todolist:
 
 以下社区指南也与大多数开发者有关。
 
+.. toctree::
+   :maxdepth: 1
+
+   deprecated
+
 Todolist:
 
 * kernel-docs
-* deprecated
 
 .. only::  subproject and html
 

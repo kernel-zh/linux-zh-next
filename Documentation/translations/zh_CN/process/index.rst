@@ -39,11 +39,11 @@
    maintainer-pgp-guide
    email-clients
    applying-patches
+   backporting
    volatile-considered-harmful
 
 Todolist:
 
-* backporting
 * adding-syscalls
 * botching-up-ioctls
 
